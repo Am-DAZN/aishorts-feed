@@ -1,0 +1,21 @@
+<!doctype html>
+<html lang="en"><head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Optimizer Choice at Fixed Token and Time Budgets in Small Transformer and Mamba-2 Language Models · AI Shorts</title>
+<meta name="description" content="Optimizer comparisons for language-model pretraining depend on the tuning protocol, the training budget, and whether cost is counted in tokens or in time. We compare AdamW, Muon, Shampoo, and sampled-Fisher K-FAC on Transformer and Mamba-2 language models with about 150M and 300M parameters. Each advanced optimizer acts on the same hidden linear matrices, and an AdamW fallback updates the remaining parameters. The protocol was frozen before the final runs: 376 calibration runs select configurations at 67.1M training tokens, and 48 final runs train on 536.9M FineWeb-Edu tokens with three paired seeds. Under this protocol no advanced arm has lower validation loss than AdamW at AdamW&#x27;s completion time. K-FAC&#x27;s mean Mamba-2 validation loss is lower by 0.0010 and 0.0055 nats/token at 1.98 and 2.85 times the training time, with test differences of mixed sign.">
+<meta property="og:site_name" content="AI Shorts">
+<meta property="og:type" content="article">
+<meta property="og:title" content="Optimizer Choice at Fixed Token and Time Budgets in Small Transformer and Mamba-2 Language Models">
+<meta property="og:description" content="Optimizer comparisons for language-model pretraining depend on the tuning protocol, the training budget, and whether cost is counted in tokens or in time. We compare AdamW, Muon, Shampoo, and sampled-Fisher K-FAC on Transformer and Mamba-2 language models with about 150M and 300M parameters. Each advanced optimizer acts on the same hidden linear matrices, and an AdamW fallback updates the remaining parameters. The protocol was frozen before the final runs: 376 calibration runs select configurations at 67.1M training tokens, and 48 final runs train on 536.9M FineWeb-Edu tokens with three paired seeds. Under this protocol no advanced arm has lower validation loss than AdamW at AdamW&#x27;s completion time. K-FAC&#x27;s mean Mamba-2 validation loss is lower by 0.0010 and 0.0055 nats/token at 1.98 and 2.85 times the training time, with test differences of mixed sign.">
+<meta property="og:url" content="https://am-dazn.github.io/aishorts-feed/s/f0013ae7fb409488">
+
+<meta name="twitter:card" content="summary">
+<style>body{font:16px/1.5 system-ui,sans-serif;max-width:560px;margin:40px auto;padding:0 16px}
+a.b{display:inline-block;margin:8px 8px 0 0;padding:10px 16px;border-radius:999px;background:#4c6ef5;color:#fff;text-decoration:none}</style>
+</head><body>
+<h1>Optimizer Choice at Fixed Token and Time Budgets in Small Transformer and Mamba-2 Language Models</h1>
+<p>Optimizer comparisons for language-model pretraining depend on the tuning protocol, the training budget, and whether cost is counted in tokens or in time. We compare AdamW, Muon, Shampoo, and sampled-Fisher K-FAC on Transformer and Mamba-2 language models with about 150M and 300M parameters. Each advanced optimizer acts on the same hidden linear matrices, and an AdamW fallback updates the remaining parameters. The protocol was frozen before the final runs: 376 calibration runs select configurations at 67.1M training tokens, and 48 final runs train on 536.9M FineWeb-Edu tokens with three paired seeds. Under this protocol no advanced arm has lower validation loss than AdamW at AdamW&#x27;s completion time. K-FAC&#x27;s mean Mamba-2 validation loss is lower by 0.0010 and 0.0055 nats/token at 1.98 and 2.85 times the training time, with test differences of mixed sign.</p>
+<p><a class=b href="aishorts://story/f0013ae7fb409488">Open in AI Shorts</a>
+<a class=b href="https://arxiv.org/abs/2612.45397">Read on arXiv ML</a></p>
+</body></html>
